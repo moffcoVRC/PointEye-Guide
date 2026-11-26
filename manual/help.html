@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>困ったとき・削除 | PointEye 操作ガイド</title><link rel="stylesheet" href="../assets/manual.css"></head>
+<body class="reader"><a class="skip" href="#main">本文へ移動</a>
+<header class="mast"><div class="mast-inner"><a class="brand" href="../index.html"><i class="eye-mark" aria-hidden="true"></i>PointEye</a>
+<span class="edition">操作ガイド</span><nav class="top-links" aria-label="主要メニュー"><a href="../index.html#contents">目次</a><a href="../manual/help.html">困ったとき・削除</a></nav>
+<details class="menu"><summary>メニュー</summary><nav aria-label="モバイル目次"><a href="../manual/start.html">クイック導入</a><a href="../manual/gaze.html">視線の調整</a><a href="../manual/expression.html">表情の編集</a><a href="../manual/help.html">困ったとき・削除</a><a href="../manual/avatars.html">テストに使用したアバター</a></nav></details></div></header>
+<div class="layout"><aside class="sidebar"><a href="../index.html#contents" class="side-title">操作ガイド目次</a><nav aria-label="章一覧"><p>はじめに</p><a href="start.html">クイック導入</a><p>操作と調整</p><a href="gaze.html">視線の調整</a><a href="expression.html">表情の編集</a><p>サポート</p><a href="help.html" aria-current="page">困ったとき・削除</a><p>参考</p><a href="avatars.html">テストに使用したアバター</a></nav></aside>
+<main id="main" class="article" data-chapter="help"><nav class="crumb" aria-label="現在地"><a href="../index.html">トップ</a><span>／</span>サポート</nav>
+<h1>困ったとき・削除</h1><details class="compact-toc"><summary>このページの見出し</summary><ul><li><a href="#購入前に導入できるか調べたい">購入前に導入できるか調べたい</a></li><li><a href="#既知の問題">既知の問題</a></li><li><a href="#不具合を問い合わせたい">不具合を問い合わせたい</a></li><li><a href="#編集画面が開けない">編集画面が開けない</a></li><li><a href="#ボーンの警告が出る">ボーンの警告が出る</a></li><li><a href="#同じ-Prefab-が複数配置されている">同じ Prefab が複数配置されている</a></li><li><a href="#プリセットの初期値に戻したい">プリセットの初期値に戻したい</a></li><li><a href="#最後に反映した設定に戻したい">最後に反映した設定に戻したい</a></li><li><a href="#他の表情・視線機能と併用したい">他の表情・視線機能と併用したい</a></li><li><a href="#製品を更新したい">製品を更新したい</a></li><li><a href="#アバターから-PointEye-を削除する">アバターから PointEye を削除する</a></li><li><a href="#プロジェクトから製品を削除したい">プロジェクトから製品を削除したい</a></li></ul></details><h2 id="購入前に導入できるか調べたい">購入前に導入できるか調べたい</h2>
+<p>無料の <strong>PointEye Checker</strong> は製品本体と別に配布しています。BOOTH の PointEye 商品ページから <code>PointEye-Checker-1.0.0.unitypackage</code> をダウンロードできます。</p>
+<p>チェッカーをインポートし、<strong>Tools → Mofcosmos → PointEye 購入前チェック</strong> を開きます。アバターを指定して <strong>導入できるか確認</strong> を押すと、既知の対象外モデル、前提ツール、ボーンと目のメッシュ、同期容量の空き、専用パラメーター名を確認できます。</p>
+<h2 id="既知の問題">既知の問題</h2>
+<p>一部のアバターでは、目ボーンがあっても、テスト中に指先を左右へ動かすと瞳が正面を向いたままになることを確認しています。</p>
+<p><strong>まめふれんず「ウズルハ」（<code>Uzuruha_full</code>）はサポート対象外です。</strong> 編集プレビューで指先を左右に動かしても、瞳が追従しないことを確認しています。</p>
+<p>購入前チェックは既知のモデルを元の Prefab 名などで照合します。名前の変更や改変で識別できないことがあります。</p>
+<p><strong>確認が必要</strong> は、左右どちらかの目ボーンに直接連動するメッシュを見つけられなかった場合にも表示します。別のボーンや Constraint を介して瞳を動かすモデルも該当することがあります。購入前に確かめるには、アバターの複製で片目のボーンを左右に回し、瞳も動くか確認してください。</p>
+<h2 id="不具合を問い合わせたい">不具合を問い合わせたい</h2>
+<ol>
+<li>Unity で問題を再現したら、<strong>Unity を再起動する前に</strong> PointEye の <strong>診断ログを開く</strong> を押します。上部メニューの <strong>Tools → Mofcosmos → PointEye 診断ログ</strong> からも開けます。</li>
+<li>対象のアバターを指定し、<strong>現在の状態で更新</strong> を押します。環境だけを調べる場合は空欄で進めます。</li>
+<li>内容を確認して <strong>この診断ログを保存…</strong> を押します。購入した BOOTH ショップのメッセージで、「何をしたとき、何が起きたか」をお知らせください。保存した JSON は調査に使用します。</li>
+</ol>
+<p>ログには前提ツールのバージョン、設定の判定、今回の Unity 起動中で直近 30 分の PointEye 操作結果（最大 64 件）が入ります。アバター名、ファイルのパス、Console の原文は記録対象外です。内容を見てからご自身で送付できます。</p>
+<h2 id="編集画面が開けない">編集画面が開けない</h2>
+<p>Play Mode を終了し、Unity のコンパイルが終わるまで待ちます。<strong>Tools → Mofcosmos → PointEye</strong> が表示されない場合は、<a href="start.html">クイック導入</a>の動作環境と Console のセットアップエラーを確認し、製品の <code>.unitypackage</code> を再インポートしてください。</p>
+<h2 id="ボーンの警告が出る">ボーンの警告が出る</h2>
+<p>Humanoid の Head、左右の腕・人差し指、左右別々の目ボーンが必要です。目の候補が複数ある場合は、Avatar Descriptor の <strong>Eye Look</strong> で左右を指定してください。</p>
+<h2 id="同じ-Prefab-が複数配置されている">同じ Prefab が複数配置されている</h2>
+<p>Hierarchy から、編集したいアバターを 1 体選んで PointEye にドロップします。</p>
+<h2 id="プリセットの初期値に戻したい">プリセットの初期値に戻したい</h2>
+<p>プリセットが見つかったアバターでは、<strong>プリセットを再読込</strong> で通常顔・反映量・可動域を初期値に戻せます。保存するには <strong>アバターに反映</strong> を押します。<strong>手動設定</strong> のアバターは編集画面で値を調整します。</p>
+<h2 id="最後に反映した設定に戻したい">最後に反映した設定に戻したい</h2>
+<p>未反映の編集をやり直すには、導入済みのアバターを Hierarchy からもう一度 PointEye の画面にドロップします。<strong>反映済み設定</strong> が表示され、最後に保存した通常顔・反映量・可動域を読み込みます。</p>
+<h2 id="他の表情・視線機能と併用したい">他の表情・視線機能と併用したい</h2>
+<p>FaceEmo などと同じシェイプキーを指定すると、追従中は PointEye 側の指定値が表示されます。Mizuki（瑞希）と rurune（ルルネ）では、追従中だけ元の Look At Constraint が一時停止します。Point を解除するか、Expression Menu の <strong>PointEye</strong> をオフにすると元の注視先に戻ります。</p>
+<h2 id="製品を更新したい">製品を更新したい</h2>
+<p>製品の <code>.unitypackage</code> で導入した場合は、新しい版の <code>.unitypackage</code> を同じプロジェクトにインポートし、セットアップが終わるまで待ちます。反映済みの設定は <code>Assets/Mofcosmos/PointEye/Generated</code> にあります。更新した動作を VRChat で使うには再アップロードしてください。</p>
+<h2 id="アバターから-PointEye-を削除する">アバターから PointEye を削除する</h2>
+<p>Hierarchy の対象アバター直下にある <strong>PointEye</strong> を削除し、シーンを保存します。Prefab モードで追加して保存した場合は、その Prefab を開いて同じ子を削除し、保存します。アップロード済みなら再アップロードしてください。</p>
+<h2 id="プロジェクトから製品を削除したい">プロジェクトから製品を削除したい</h2>
+<ol>
+<li>使用中の各シーン・Prefab から、上の手順でアバターの <strong>PointEye</strong> を削除して保存します。</li>
+<li><strong>Window → Package Manager → In Project</strong> で <strong>Mofcosmos PointEye</strong> を選び、<strong>Remove</strong> を押します。</li>
+<li>Project で <code>Assets/Mofcosmos/PointEyeInstaller</code> を削除します。保存した設定も不要になった場合だけ、<code>Assets/Mofcosmos/PointEye/Generated</code> を削除してください。別途導入した無料チェッカーも削除する場合は、<code>Assets/Mofcosmos/PointEyeChecker</code> を削除します。</li>
+</ol>
+<nav class="pager" aria-label="章移動"><a href="expression.html"><small>← 前へ</small>表情の編集</a><a href="avatars.html"><small>次へ →</small>テストに使用したアバター</a></nav></main>
+<aside class="toc"><p>このページの見出し</p><ul><li><a href="#購入前に導入できるか調べたい">購入前に導入できるか調べたい</a></li><li><a href="#既知の問題">既知の問題</a></li><li><a href="#不具合を問い合わせたい">不具合を問い合わせたい</a></li><li><a href="#編集画面が開けない">編集画面が開けない</a></li><li><a href="#ボーンの警告が出る">ボーンの警告が出る</a></li><li><a href="#同じ-Prefab-が複数配置されている">同じ Prefab が複数配置されている</a></li><li><a href="#プリセットの初期値に戻したい">プリセットの初期値に戻したい</a></li><li><a href="#最後に反映した設定に戻したい">最後に反映した設定に戻したい</a></li><li><a href="#他の表情・視線機能と併用したい">他の表情・視線機能と併用したい</a></li><li><a href="#製品を更新したい">製品を更新したい</a></li><li><a href="#アバターから-PointEye-を削除する">アバターから PointEye を削除する</a></li><li><a href="#プロジェクトから製品を削除したい">プロジェクトから製品を削除したい</a></li></ul></aside></div>
+<footer><div><a class="brand small" href="../index.html">PointEye</a><span>VRChat アバター用 視線追従ギミック</span></div><a href="../index.html#contents">操作ガイド目次 ↑</a></footer>
+</body></html>
